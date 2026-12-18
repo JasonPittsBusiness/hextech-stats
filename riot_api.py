@@ -48,7 +48,7 @@ async def get_rank_data(puuid):
 
 async def main():
     load_dotenv()
-    account = await get_puuid("Alseus", "NA1")
+    account = await get_account("Alseus", "NA1")
     rank_data = await get_rank_data(account["puuid"])
     return rank_data
 
