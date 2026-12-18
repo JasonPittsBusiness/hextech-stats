@@ -61,4 +61,5 @@ async def read_rank(game_name: str, tag_line: str):
     await database.upsert_player(
         account["puuid"], account["gameName"], account["tagLine"]
     )
+    await update_ranks(account["puuid"])
     return await riot_api.get_rank_data(account["puuid"])
