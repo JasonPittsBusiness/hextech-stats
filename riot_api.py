@@ -16,8 +16,11 @@ RIOT_QUEUES = {
     "premade": "RANKED_PREMADE_5x5",
 }
 
+load_dotenv()
 
-async def get_puuid(game_name, tag_line):
+
+async def get_account(game_name, tag_line):
+    """Returns the PUUID, game name and tag line for a Riot account in a dictionary"""
     riot_api_key = os.getenv("RIOT_API_KEY")
 
     headers = {"X-Riot-Token": riot_api_key}
